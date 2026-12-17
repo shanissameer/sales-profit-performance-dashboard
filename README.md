@@ -1,12 +1,25 @@
 # 📊 Sales & Profit Performance Dashboard | Power BI
 
-An interactive **4-page Business Intelligence dashboard** developed using Microsoft Power BI to analyze business sales, profitability, product performance, and discount distribution.
+An interactive **4-page Business Intelligence dashboard** built using Microsoft Power BI to analyze sales performance, profitability, product trends, and discount distribution.
 
-This project transforms business data into meaningful insights through KPI cards, interactive charts, data tables, and filters.
+This project transforms raw business data into meaningful insights through KPI cards, interactive visualizations, data tables, and filters, helping users understand business performance more effectively.
 
 ---
 
-## 📌 Dashboard Overview
+## 📄 Dashboard Preview
+
+**[👉 View Complete 4-Page Dashboard (PDF)](Documentation/Sales%20%26%20Profit%20Performance%20Dashboard.pdf)**
+
+The PDF includes all four dashboard pages:
+
+1. Executive Overview
+2. Sales Analysis
+3. Product Performance
+4. Profit & Discount Analysis
+
+---
+
+## 📌 Dashboard Features
 
 ### 1. Executive Overview
 - Total Sales and Gross Sales KPIs
@@ -14,31 +27,26 @@ This project transforms business data into meaningful insights through KPI cards
 - Country-wise sales performance
 - Sales distribution by business segment
 
-![Executive Overview](Screenshots/Executive_Overview.png)
-
 ### 2. Sales Analysis
 - Product-wise sales performance
 - Monthly sales trends
-- Segment-wise comparisons
+- Segment-wise sales comparisons
 - Country-wise sales breakdown
-
-![Sales Analysis](Screenshots/Sales_Analysis.png)
+- Interactive filtering
 
 ### 3. Product Performance
 - Product-wise profit distribution
-- Sales vs Profit analysis
-- Profit margin comparison
+- Sales vs. Profit analysis
+- Product profit margin comparison
 - Units sold by product
-
-![Product Performance](Screenshots/Product_Performance.png)
+- Product performance summary
 
 ### 4. Profit & Discount Analysis
 - Profit by business segment
 - Profit by discount level
 - Discount distribution analysis
 - Country-wise profit breakdown
-
-![Profit & Discount Analysis](Screenshots/Profit_Discount_Analysis.png)
+- Interactive filtering
 
 ---
 
@@ -55,11 +63,11 @@ This project transforms business data into meaningful insights through KPI cards
 
 ## 🛠️ Tools & Technologies
 
-- Microsoft Power BI
-- Data Visualization
-- Business Intelligence
-- Data Analysis
-- Interactive Dashboard Design
+- **Microsoft Power BI** – Dashboard development and visualization
+- **Power Query** – Data preparation and transformation
+- **DAX** – Calculations and business metrics
+- **Data Visualization** – Interactive charts and KPI reporting
+- **Business Intelligence** – Sales and profitability analysis
 
 ---
 
@@ -71,32 +79,41 @@ sales-profit-performance-dashboard/
 ├── PowerBI/
 │   └── Sales_Profit_Dashboard.pbix
 │
-├── Screenshots/
-│   ├── Executive_Overview.png
-│   ├── Sales_Analysis.png
-│   ├── Product_Performance.png
-│   └── Profit_Discount_Analysis.png
-│
 ├── Documentation/
-│   └── Dashboard_Preview.pdf
+│   └── Sales & Profit Performance Dashboard.pdf
 │
 └── README.md
 ```
 
 ---
 
-## 🎯 Project Objective
+## 🎯 Project Objectives
 
-The objective of this project was to build an interactive business intelligence dashboard that helps users understand sales trends, evaluate profitability, compare product performance, and analyze the impact of discounts.
-
-This is an independent portfolio project demonstrating practical Power BI dashboard development and data visualization skills.
+- Monitor overall sales and profitability.
+- Identify top-performing products.
+- Compare sales across countries and business segments.
+- Analyze the relationship between sales and profit.
+- Understand discount distribution and its impact on profitability.
+- Present business insights through an interactive dashboard.
 
 ---
 
-## 👨‍💻 Project Information
+## 💡 Project Information
 
-**Project Type:** Personal Portfolio Project  
-**Category:** Data Analytics & Business Intelligence  
-**Tool:** Microsoft Power BI  
-**Dashboard Pages:** 4
+| Detail | Description |
+|---|---|
+| Project Type | Independent Portfolio Project |
+| Category | Data Analytics & Business Intelligence |
+| Tool | Microsoft Power BI |
+| Dashboard Pages | 4 |
+| Focus | Sales, Profitability & Product Performance |
 
+---
+
+## 👨‍💻 About This Project
+
+This self-initiated project demonstrates practical skills in Power BI dashboard development, business data analysis, data visualization, and interactive reporting.
+
+The goal was to create a structured, multi-page dashboard that presents important business metrics and performance insights in an accessible visual format.
+
+**Thank you for visiting this project!**
