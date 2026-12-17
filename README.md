@@ -8,8 +8,6 @@ This project transforms raw business data into meaningful insights through KPI c
 
 ## 📄 Dashboard Preview
 
-**[👉 View Complete 4-Page Dashboard (PDF)](## 📄 Dashboard Preview
-
 [👉 View Complete 4-Page Dashboard (PDF)](Sales%20%26%20Profit%20Performance%20Dashboard.pdf))**
 
 The PDF includes all four dashboard pages:
